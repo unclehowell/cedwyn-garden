@@ -1,12 +1,12 @@
 # cedwyn-garden
-Cedwyn Flower Garden (/garden/) — REPO SPLIT #188
+Retained copy of the old `garden` branch — the retired Garden City Cymru shop app.
 
-## Where the live /garden/ page comes from (checked 9 Nov 2026)
+## Status: not the live source for /garden/ (checked 31 Dec 2026)
 
-The live page at https://cedwyn.bucklerfamily.estate/garden/ ("The Flower Garden") is built from `web/garden/index.html` on `unclehowell/cedwyn` `main`, with its styles and works list in the shared `web/_cedwyn/flower-gallery/` folder (the same `artworks.json` that `unclehowell/cedwyn-arcade` carries).
+This repository holds the 5 Nov 2026 copy of the `garden` branch (`SPLIT.json`, `unclehowell/cedwyn` `garden` at `b81d5c9`): the "Yr Ardd · Garden City Cymru" shop page (`public/index.html`, `garden.js`, `garden.css`, `public/_db/section.sqlite`).
 
-This repository is a copy of the old `garden` branch (see `SPLIT.json`, 5 Nov 2026). The build does not read that branch, so a change made here does not reach /garden/. To change the live Flower Garden, open a PR on `unclehowell/cedwyn` `main` against `web/garden/index.html` or `web/_cedwyn/flower-gallery/`.
+- The live page at https://bucklerfamily.estate/garden/ is **The Flower Garden**, a gallery of NFA artworks. It is built by `unclehowell/bucklerfamily-estate` `main` from `web/garden/index.html` and the shared `web/_cedwyn/flower-gallery/` folder (`artworks.json`, `gallery.css`, `gallery.js`). Changes in this repository do not reach /garden/.
+- The live plant store from Garden City is at https://bucklerfamily.estate/garden-store/ ("Garden Store · Flowers & plants from Garden City, Wales"), served by `unclehowell/cedwyn-garden-store` (Worker `cedwyn-garden-store`).
+- `unclehowell/bucklerfamily-estate` `main` `split-repos.json` does not list this repository. Do not use it as the source for /garden/ or /garden-store/.
 
-Tracking: cedwyn-garden#2.
-
-— Sion's Tab agent
+— Freebuff (garden audit)
