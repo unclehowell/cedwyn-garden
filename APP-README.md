@@ -1,5 +1,7 @@
 # garden — The Garden · Garden City Cymru (Cedwyn webapp branch)
 
+**Status (31 Dec 2026): not deployed and not the source of /garden/.** This is a retained copy of the retired Garden City shop app (old `garden` branch). The live /garden/ page is The Flower Garden gallery, built from `unclehowell/bucklerfamily-estate` `main` (`web/garden/` + `web/_cedwyn/flower-gallery/`). The live plant store is /garden-store/ from `unclehowell/cedwyn-garden-store`. See `README.md`.
+
 Served at /garden/ on cedwyn.bucklerfamily.estate once themes.json on main lists it (id garden, branch garden, dir public).
 A showcase of every product in Garden City Cymru's shop (gardencity.cymru), created by Mary Buckler, granddaughter of
 Mary Williams. This page takes no payment, holds no stock and runs no checkout: "Buy" and "Checkout at Garden City" open
